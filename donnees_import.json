@@ -1,0 +1,74 @@
+[
+  {
+    "titre": "Counter-Strike 2",
+    "studio": "Valve",
+    "plateforme": "PC",
+    "annee": 2023,
+    "genre": "FPS",
+    "note": 18,
+    "imagePath": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
+  },
+  {
+    "titre": "Grand Theft Auto V",
+    "studio": "Rockstar North",
+    "plateforme": "PC/PS5/Xbox",
+    "annee": 2013,
+    "genre": "Action-Aventure",
+    "note": 19,
+    "imagePath": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/games/fob/640/V.jpg"
+  },
+  {
+    "titre": "Red Dead Redemption",
+    "studio": "Rockstar San Diego",
+    "plateforme": "PS4/Switch",
+    "annee": 2010,
+    "genre": "Action-Aventure",
+    "note": 20,
+    "imagePath": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/games/fob/640/reddeadredemption.jpg"
+  },
+  {
+    "titre": "Cyberpunk 2077",
+    "studio": "CD Projekt Red",
+    "plateforme": "PC/PS5/Xbox",
+    "annee": 2020,
+    "genre": "RPG",
+    "note": 18,
+    "imagePath": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+    "titre": "Elden Ring",
+    "studio": "FromSoftware",
+    "plateforme": "PC/PS5/Xbox",
+    "annee": 2022,
+    "genre": "Action-RPG",
+    "note": 19,
+    "imagePath": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+    "titre": "GTA: Vice City Stories",
+    "studio": "Rockstar Leeds",
+    "plateforme": "PSP/PS2",
+    "annee": 2006,
+    "genre": "Action",
+    "note": 16,
+    "imagePath": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/games/fob/640/vicecitystories.jpg"
+  },
+  {
+    "titre": "GTA: Liberty City Stories",
+    "studio": "Rockstar Leeds",
+    "plateforme": "PSP/PS2",
+    "annee": 2005,
+    "genre": "Action",
+    "note": 16,
+    "imagePath": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/games/fob/640/libertycitystories.jpg"
+  },
+  {
+    "titre": "Clair Obscur: Expedition 33",
+    "studio": "Sandfall Interactive",
+    "plateforme": "PC/PS5/Xbox",
+    "annee": 2025,
+    "genre": "RPG",
+    "note": 19,
+    "imagePath": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
+  }
+]

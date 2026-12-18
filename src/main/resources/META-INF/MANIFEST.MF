@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Main-Class: com.exemple.collection.AppCollection
+Class-Path: javafx-base-17.0.2.jar javafx-graphics-17.0.2-win.jar javafx
+ -fxml-17.0.2.jar gson-2.8.9.jar javafx-controls-17.0.2.jar javafx-contr
+ ols-17.0.2-win.jar javafx-fxml-17.0.2-win.jar javafx-base-17.0.2-win.ja
+ r javafx-graphics-17.0.2.jar
+

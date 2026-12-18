@@ -1,0 +1,25 @@
+HIÉRARCHIE DES COMPOSANTS (Arbre FXML)
+--------------------------------------
+└── BorderPane (Racine)
+    ├── TOP : VBox
+    │   ├── MenuBar
+    │   │   └── Menu "Fichier" (Importer, Exporter, Quitter)
+    │   └── HBox (Barre d'outils)
+    │       ├── TextField (Recherche)
+    │       ├── ComboBox (Filtre Genre)
+    │       ├── ComboBox (Filtre Plateforme)
+    │       ├── ComboBox (Tri)
+    │       ├── ToggleButton (Ordre)
+    │       └── ToggleButton (Thème Sombre)
+    ├── CENTER : ListView (Vue globale avec CellFactory personnalisée)
+    └── RIGHT : VBox (Panneau de détails)
+        ├── Label (Titre de section)
+        ├── StackPane
+        │   └── ImageView (Miniature du jeu)
+        ├── Button (Choisir une image)
+        ├── GridPane (Formulaire)
+        │   ├── Labels (Titre, Studio, Plateforme, Année, Genre, Note)
+        │   ├── TextFields (Saisie des textes)
+        │   └── Spinner (Note /20)
+        ├── HBox (Boutons d'action : Ajouter, Modifier, Supprimer)
+        └── Label (Statistiques / "Ma Touche")

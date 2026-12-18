@@ -1,0 +1,13 @@
+Gestionnaire de Collection de Jeux Vidéo
+
+Fonctionnalités principales :
+- Affichage global : Liste exhaustive des jeux avec miniatures et titres.
+- Affichage détaillé : Consultation de toutes les informations d'un jeu (Studio, Année, Plateforme, Note) et visualisation d'une image en grand.
+- Gestion complète (CRUD) : Possibilité d'ajouter, modifier ou supprimer des jeux de la collection.
+- Filtrage avancé : Recherche textuelle par titre et filtrage par genre (RPG, FPS, etc.) ou par plateforme (PC, PS5, Switch, etc.).
+- Tri dynamique : Classement de la liste par ordre alphabétique ou par année de sortie.
+- Import/Export : Sauvegarde de la collection actuelle dans un fichier JSON et possibilité d'importer une base de données existante.
+
+Fonctionnalités additionnelles :
+- Thème Sombre : Bascule entre un mode clair et sombre pour un meilleur confort visuel.
+- Statistiques en temps réel (Touche personnelle) : Affichage dynamique du nombre de jeux présents dans la liste actuelle.

@@ -1,0 +1,38 @@
+@startuml
+package "com.exemple.collection" {
+    class Jeu {
+        - String titre
+        - String studio
+        - String plateforme
+        - int annee
+        - String genre
+        - int note
+        + getTitre(): String
+        + setTitre(String)
+        + toString(): String
+    }
+
+    class GestionnaireCollection {
+        - ObservableList<Jeu> listeJeux
+        - FilteredList<Jeu> listeFiltree
+        - SortedList<Jeu> listeTriee
+        + ajouter(Jeu)
+        + supprimer(Jeu)
+        + filtrer(String)
+        + trier(String, boolean)
+        + exporter(File)
+        + importer(File)
+    }
+
+    class MainController {
+        - GestionnaireCollection gestionnaire
+        + initialize()
+        - handleAjouter()
+        - handleModifier()
+        - handleSupprimer()
+    }
+
+    MainController --> GestionnaireCollection
+    GestionnaireCollection o-- Jeu
+}
+@enduml

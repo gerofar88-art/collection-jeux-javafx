@@ -1,0 +1,45 @@
+.root {
+    -fx-base: #f4f4f4;
+}
+
+.dark-theme {
+    -fx-base: #2b2b2b;
+    -fx-control-inner-background: #3c3f41;
+    -fx-background-color: #2b2b2b;
+    -fx-text-fill: white;
+}
+
+.dark-theme .label {
+    -fx-text-fill: white;
+}
+
+.dark-theme .list-cell {
+    -fx-background-color: #3c3f41;
+    -fx-text-fill: white;
+}
+
+.dark-theme .list-cell:selected {
+    -fx-background-color: #4b6eaf;
+}
+
+.dark-theme .text-field, .dark-theme .combo-box, .dark-theme .spinner {
+    -fx-control-inner-background: #45494a;
+    -fx-text-fill: white;
+}
+
+.dark-theme .button {
+    -fx-background-color: #4e5052;
+    -fx-text-fill: white;
+}
+
+.dark-theme .vbox, .dark-theme .hbox, .dark-theme .grid-pane {
+    -fx-background-color: #2b2b2b;
+}
+
+.dark-theme .menu-bar {
+    -fx-background-color: #3c3f41;
+}
+
+.dark-theme .menu-bar .label {
+    -fx-text-fill: white;
+}
